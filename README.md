@@ -13,8 +13,7 @@ Abaixo estão os módulos práticos desenvolvidos ao longo do curso de Engenhari
 | Módulo / Projeto | Descrição | Status | Repositório |
 | :--- | :--- | :---: | :---: |
 | **Pytorch Datacamp** | Introdução à criação de arquiteturas de Redes Neurais, avaliação, otimização e aplicação prática de tensores usando PyTorch. | Done | [🔗 Ver Repositório](https://github.com/CvGonjr/Pytorch-datacamp) |
-
-*Nota: Outros laboratórios e tópicos serão adicionados futuramente como submódulos independentes.*
+| **Scikit-learn Datacamp** | Conceitos de classificação, regressão, avaliação de modelos e pipelines de machine learning usando Scikit-learn. | Done | [🔗 Ver Repositório](https://github.com/CvGonjr/Scikit-learn-datacamp) |
 
 ---
 

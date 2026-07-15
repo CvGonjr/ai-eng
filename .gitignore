@@ -11,5 +11,4 @@ env/
 .DS_Store
 Thumbs.db
 
-# Temporarily ignore Scikit-learn-datacamp (not yet set up as a submodule)
-Scikit-learn-datacamp/
+

@@ -1,3 +1,6 @@
 [submodule "Pytorch-datacamp"]
 	path = Pytorch-datacamp
 	url = https://github.com/CvGonjr/Pytorch-datacamp.git
+[submodule "Scikit-learn-datacamp"]
+	path = Scikit-learn-datacamp
+	url = https://github.com/CvGonjr/Scikit-learn-datacamp.git
