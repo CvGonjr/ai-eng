@@ -1,0 +1,3 @@
+[submodule "Pytorch-datacamp"]
+	path = Pytorch-datacamp
+	url = https://github.com/CvGonjr/Pytorch-datacamp.git

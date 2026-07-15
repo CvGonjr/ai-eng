@@ -1,0 +1,15 @@
+# Ignore virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Ignore sensitive config
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporarily ignore Scikit-learn-datacamp (not yet set up as a submodule)
+Scikit-learn-datacamp/
